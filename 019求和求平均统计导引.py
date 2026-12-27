@@ -15,7 +15,7 @@ students['Average'] = temp.mean(axis=1)
 
 col_mean = students[['Test_1', 'Test_2', 'Test_3', 'Total', 'Average']].mean()
 col_mean['Name'] = 'Summary'
-students = students.append(col_mean, ignore_index=True)
+students = pd.concat([students, col_mean.to_frame().T], ignore_index=True)  # DataFrame.append removed in pandas 2.0
 
 students.Test_1 = students.Test_1.astype(int)  # 成绩为整数
 students.Test_2 = students.Test_2.astype(int)  # 成绩为整数

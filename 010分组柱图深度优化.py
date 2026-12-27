@@ -3,12 +3,13 @@ import matplotlib.pyplot as plt
 import random
 
 students = pd.read_excel('Temp/Field009.xlsx')  # , index_col='Field'
-students.sort_values(by=2017, inplace=True, ascending=False)
+students.columns = [str(c) for c in students.columns]  # pandas 3: int y labels are positional
+students.sort_values(by='2017', inplace=True, ascending=False)
 # for i in homes.index:
 #     homes.at[i, 2016] = random.randint(100, 2000) * 100
 print(students)
 # homes.to_excel('Temp/Field009.xlsx')
-students.plot.bar(x='Field', y=[2016, 2017], color=['pink', '#303030'], title='International Students by Field')
+students.plot.bar(x='Field', y=['2016', '2017'], color=['pink', '#303030'], title='International Students by Field')
 # plt.bar(homes.Field,homes.Number,color='pink')
 # plt.xticks(homes.Field,rotation='90')
 plt.title('International Students by Field', fontsize=16, fontweight='bold')

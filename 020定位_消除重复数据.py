@@ -13,5 +13,5 @@ dupe = dupe[dupe]
 print(dupe)
 print(dupe.index)
 
-print(students.iloc[dupe.index])
+print(students.loc[dupe.index])  # index labels, not positions
 # print(students)

@@ -25,11 +25,11 @@ books = pd.read_excel('Temp/Books004.xlsx', skiprows=3, usecols='E:H', index_col
 
 for i in books.index:
     # books['ID'].at[i] = i + 1
-    books.at[i, 'ID'] = i + 1
+    books.at[i, 'ID'] = str(i + 1)  # ID column is str dtype (pandas 3 strict)
     # books['InStore'].at[i] = 'Yes' if i % 2 == 0 else 'No'
     books.at[i, 'InStore'] = 'Yes' if i % 2 == 0 else 'No'
     # # books['Date'].at[i] = start + timedelta(days=i)
-    books.at[i, 'Date'] = add_month(start, i)
+    books.at[i, 'Date'] = add_month(start, i).isoformat()
 books.set_index('ID', inplace=True)
 print(books)
 books.to_excel('Temp/output004.xlsx')

@@ -1,5 +1,7 @@
 # PandasVsExcel
 
+![Python](https://img.shields.io/badge/Python-3.12-blue) ![pandas](https://img.shields.io/badge/pandas-3.1-150458) ![matplotlib](https://img.shields.io/badge/matplotlib-3.11-11557c)
+
 用 Pandas 处理 Excel 的练习脚本集：共 20 个独立脚本，覆盖读写 Excel/CSV、筛选排序、函数填充、数据校验、透视，以及用 Matplotlib 画柱状图、饼图、折线图、散点图等。
 
 ## 运行
