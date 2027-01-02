@@ -1,4 +1,4 @@
-# PandasVsExcel
+# pandas-excel-cookbook
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![pandas](https://img.shields.io/badge/pandas-3.1-150458) ![matplotlib](https://img.shields.io/badge/matplotlib-3.11-11557c)
 
@@ -44,3 +44,14 @@ python3 001创建文件.py
 - `pandas`：全部 20 个脚本都用
 - `matplotlib`：图表类脚本用
 - `openpyxl`：`read_excel` / `to_excel` 读写 .xlsx 的引擎
+
+## 分支说明
+
+| 分支 | 用途 | 状态 |
+| --- | --- | --- |
+| `master` | 主分支，20 个练习脚本与依赖说明 | 持续维护 |
+| `docs/readme-20270102` | 2027-01-02 维护记录与改名说明 | 已合并 `master` |
+
+## 最近维护记录
+
+- 2027-01-02：仓库由 PandasVsExcel 改名为 pandas-excel-cookbook；依赖审计无可升版本（`requirements.txt` 已为 pandas 3.1 / matplotlib 3.11 / openpyxl 3.1 系列的兼容区间，2026-12-28 已验证 20/20 脚本），本次无代码改动。GitHub/Gitee 镜像同步。
